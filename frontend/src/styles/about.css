@@ -1,0 +1,128 @@
+.about-page {
+  color: var(--text-dark);
+  background: var(--bg-color);
+  font-family: 'Space Grotesk', 'Avenir Next', var(--font-family);
+}
+
+.about-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--brand-night);
+  color: var(--brand-cream);
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  inset: -30%;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 72% 44%, #a83b21 0, transparent 41%),
+    radial-gradient(ellipse at 22% 60%, var(--brand-rust) 0, transparent 42%);
+  animation: about-glow 4s ease-out both;
+}
+
+.about-hero-layout {
+  display: grid;
+  min-height: 565px;
+  align-items: center;
+  grid-template-columns: 1.05fr .95fr;
+  gap: clamp(24px, 5vw, 76px);
+  padding-block: clamp(44px, 8vw, 110px);
+}
+
+.about-hero-copy { animation: about-reveal 700ms ease-out both; }
+.about-kicker { margin: 0 0 13px; color: var(--primary); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.about-hero .about-kicker { color: var(--brand-saffron-light); }
+
+.about-hero h1,
+.about-heading,
+.about-founder h3 {
+  color: inherit;
+  letter-spacing: -.065em;
+  line-height: .99;
+  margin: 0;
+}
+
+.about-hero h1 { font-size: clamp(3.2rem, 7.4vw, 7.4rem); }
+.about-hero h1 em { color: var(--brand-saffron-light); font-style: normal; }
+.about-hero-copy > p:not(.about-kicker) { max-width: 39ch; margin: 22px 0; color: var(--brand-peach); font-size: 1.08rem; }
+
+.about-hero-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 10px;
+}
+
+.about-hero-portraits img,
+.about-founder-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center 16%;
+}
+
+.about-hero-portraits img {
+  aspect-ratio: 3 / 5;
+  border-radius: 100vw 100vw 15px 15px;
+  outline: 1px solid rgb(255 220 199 / 44%);
+  animation: about-reveal 800ms 120ms ease-out both;
+}
+
+.about-hero-portraits img:last-child { animation-delay: 230ms; }
+.about-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 17px; min-height: 46px; border-radius: 100px; background: var(--brand-saffron-light); color: var(--brand-night); font-weight: 700; transition: transform 220ms ease, background-color 220ms ease; }
+.about-button:hover { background: var(--brand-saffron); transform: translateY(-2px); }
+.about-button-outline { background: var(--surface-color); box-shadow: inset 0 0 0 1px var(--border-dark); }
+
+.about-founders, .about-work { padding-block: clamp(52px, 8vw, 108px); }
+.about-heading { font-size: clamp(2.45rem, 5.5vw, 5.1rem); scroll-margin-top: 125px; }
+.about-founder { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: clamp(24px, 7vw, 100px); margin-top: clamp(28px, 6vw, 74px); }
+.about-founder-reversed { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+.about-founder-reversed .about-founder-portrait { order: 1; }
+.about-founder-portrait { border-radius: 22px; overflow: hidden; background: var(--brand-peach); border: 1px solid var(--border-dark); }
+.about-founder-portrait img { aspect-ratio: 4 / 5; transition: transform 450ms ease; }
+.about-founder-portrait:hover img { transform: scale(1.035); }
+.about-founder h3 { font-size: clamp(2.4rem, 5vw, 4.7rem); margin-bottom: 20px; }
+.about-founder h3 span { display: block; color: var(--primary); font-size: .58em; line-height: 1.2; letter-spacing: -.035em; }
+.about-founder-copy > p:not(.about-kicker) { color: var(--text-medium); max-width: 59ch; }
+.about-socials, .about-collections { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.about-socials a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding-inline: 12px; border: 1px solid var(--border-dark); border-radius: 100px; font-weight: 700; font-size: .9rem; }
+.about-socials a:hover { color: var(--primary); border-color: var(--primary); }
+
+.about-work { border-top: 1px solid var(--border-dark); background: var(--brand-cream); }
+.about-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+.about-highlights li { padding: clamp(16px, 3vw, 28px); background: var(--surface-color); border: 1px solid var(--border-dark); border-radius: 16px; }
+.about-highlights svg { color: var(--primary); margin-bottom: 9px; }
+.about-highlights h3 { color: inherit; }
+.about-highlights p { color: var(--text-medium); margin-bottom: 0; }
+.about-collections { margin-top: 24px; }
+
+.about-in-view { animation: about-reveal 650ms ease-out both; }
+.about-highlights li:nth-child(2) { animation-delay: 75ms; }
+.about-highlights li:nth-child(3) { animation-delay: 150ms; }
+
+@keyframes about-reveal {
+  from { opacity: .35; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes about-glow {
+  from { transform: translate(-7%, 6%) rotate(-5deg); }
+  to { transform: translate(3%, -2%) rotate(3deg); }
+}
+
+@media (max-width: 740px) {
+  .about-hero-layout, .about-founder, .about-founder-reversed, .about-highlights { grid-template-columns: 1fr; }
+  .about-hero-layout { min-height: 0; }
+  .about-hero-portraits { width: min(100%, 390px); }
+  .about-founder-reversed .about-founder-portrait { order: 0; }
+  .about-founder-portrait { width: min(100%, 460px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page *, .about-hero::before { animation: none; transition: none; }
+  .about-button:hover, .about-founder-portrait:hover img { transform: none; }
+}

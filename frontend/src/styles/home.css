@@ -1,0 +1,456 @@
+.darja-home {
+  --darja-paper: var(--brand-cream);
+  --darja-ink: var(--text-dark);
+  --darja-orange: var(--brand-saffron);
+  --darja-night: var(--brand-night);
+  color: var(--darja-ink);
+  background: var(--darja-paper);
+  font-family: 'Space Grotesk', 'Avenir Next', var(--font-family);
+}
+
+.darja-home :focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+.darja-wrap { width: min(100% - clamp(36px, 9vw, 140px), 1280px); margin-inline: auto; }
+
+.darja-hero {
+  position: relative;
+  display: grid;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--brand-cream);
+  color: var(--brand-night);
+}
+
+.darja-carousel {
+  background:
+    radial-gradient(ellipse at 92% 34%, color-mix(in srgb, var(--slide-tint) 21%, #ffbd72), transparent 55%),
+    linear-gradient(139deg, #fffdf5 6%, #ffe4a9 59%, #ffb598);
+}
+
+.darja-carousel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  align-items: center;
+  gap: 20px clamp(20px, 5vw, 76px);
+  padding-top: clamp(24px, 5vw, 74px);
+}
+
+.darja-carousel-copy {
+  display: grid;
+  justify-items: start;
+  gap: clamp(18px, 3vw, 34px);
+}
+
+.darja-carousel-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.darja-carousel-brand p {
+  margin: 0;
+  color: #762622;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.darja-carousel-logo {
+  display: block;
+  width: 58px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgb(125 34 30 / 13%);
+}
+
+.darja-carousel-tagline, .darja-display {
+  color: inherit;
+  font-weight: 700;
+  margin: 0;
+}
+
+.darja-carousel-tagline {
+  font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', Mangal, sans-serif;
+  color: #75221d;
+  font-size: clamp(2.7rem, 5.2vw, 5.7rem);
+  line-height: 1.19;
+  overflow-wrap: anywhere;
+}
+
+.darja-carousel-tagline {
+  display: grid;
+  align-items: center;
+}
+
+.darja-carousel-tagline span {
+  display: block;
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.darja-tagline-measure { visibility: hidden; }
+.darja-tagline-current { animation: darja-rise 480ms ease-out both; }
+
+.darja-carousel-tagline::after {
+  content: '';
+  display: block;
+  width: clamp(46px, 8vw, 105px);
+  height: 5px;
+  margin-top: 12px;
+  border-radius: 100px;
+  background: var(--brand-gradient);
+}
+
+.darja-carousel .darja-button-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 5px 12px rgb(152 24 25 / 21%);
+}
+
+.darja-carousel .darja-button-primary:hover { background: var(--primary-hover); }
+
+.darja-carousel .darja-button-outline {
+  border-color: #ac5942;
+  background: rgb(255 255 255 / 56%);
+  color: #75221d;
+}
+
+.darja-display { letter-spacing: -.087em; line-height: .95; }
+
+.darja-carousel-photo {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1 / 1.05;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 88%);
+  border-radius: 36px 36px 16px 16px;
+  background: #ffcf9e;
+  box-shadow: 0 12px 38px rgb(121 48 24 / 17%);
+}
+
+.darja-carousel-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  animation: darja-photo-appear 420ms ease-out both;
+}
+
+.darja-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+  font-size: .85rem;
+  white-space: nowrap;
+}
+
+.darja-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.darja-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 17px;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: .9rem;
+  transition: transform 220ms ease, background-color 220ms ease;
+}
+
+.darja-button-primary { background: var(--darja-orange); color: #2b140b; }
+.darja-button-outline { border-color: #efcbb9; color: #fff5ed; background: rgb(34 23 18 / 44%); }
+.darja-button-dark { background: var(--darja-ink); color: #fff8ef; }
+.darja-button-light { background: #fff2e1; color: var(--darja-ink); }
+.darja-button:hover { transform: translateY(-2px); }
+.darja-button-primary:hover { background: var(--brand-saffron-light); }
+
+.darja-hero-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 14px 20px;
+  border-top: 1px solid rgb(117 34 29 / 27%);
+}
+
+.darja-scroll { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; font-size: .87rem; }
+.darja-motion { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #ac5942; color: #75221d; border-radius: 50%; background: rgb(255 255 255 / 48%); }
+
+.darja-collections, .darja-featured, .darja-portraits, .darja-closing { padding-block: clamp(54px, 8vw, 120px); }
+.darja-collections {
+  scroll-margin-top: 115px;
+  background: radial-gradient(ellipse at 6% 14%, #ffd5b65c, transparent 47%),
+    radial-gradient(ellipse at 98% 79%, #f7d8ca66, transparent 46%);
+}
+.darja-display { font-size: clamp(2.75rem, 6.2vw, 6.2rem); }
+.darja-collection-grid { display: grid; grid-template-columns: 1.16fr 1fr; gap: clamp(12px, 2vw, 30px); margin-top: 28px; }
+
+.darja-collection-tile {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: clamp(260px, 36vw, 510px);
+  align-items: end;
+  border-radius: 18px;
+  background: #652f21;
+  color: #fff4e9;
+}
+
+.darja-collection-tile img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 650ms ease; }
+.darja-collection-adults img { object-position: 50% 35%; }
+.darja-collection-kids { width: 100%; min-width: 0; aspect-ratio: 7 / 6; }
+.darja-collection-kids img { object-position: center top; transform-origin: center top; }
+.darja-collection-tile::after { content: ''; position: absolute; inset: 35% 0 0; z-index: -1; background: linear-gradient(transparent, rgb(36 17 9 / 90%)); }
+.darja-collection-kids::after { inset-block-start: 60%; }
+
+
+.darja-collection-label { display: flex; align-items: end; justify-content: space-between; gap: 12px; width: 100%; padding: clamp(16px, 3vw, 32px); font-weight: 700; font-size: clamp(1.6rem, 4vw, 3.3rem); line-height: 1; letter-spacing: -.055em; }
+.darja-round-arrow { display: grid; flex: none; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--darja-orange); color: var(--darja-ink); }
+
+.darja-featured { background: var(--bg-color); border-block: 1px solid var(--border-dark); }
+.darja-product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); margin-top: 28px; }
+.darja-product-grid .wishlist-btn { opacity: 1; }
+.darja-product-grid .product-card { min-width: 0; }
+
+.darja-portraits { overflow: hidden; background: radial-gradient(ellipse at 95% 25%, var(--brand-rust), transparent 65%), var(--darja-night); color: var(--darja-paper); }
+.darja-portrait-layout { display: grid; grid-template-columns: .78fr 1.22fr; gap: clamp(26px, 6vw, 85px); align-items: center; }
+.darja-portrait-copy p { margin: 18px 0 21px; }
+.darja-portrait-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(5px, 1.3vw, 16px); padding-block: 15px; }
+.darja-portrait-strip img { width: 100%; aspect-ratio: 3 / 5; object-fit: cover; object-position: center 28%; border-radius: 70px 70px 12px 12px; }
+.darja-portrait-strip img:nth-child(2) { margin-top: 22px; }
+
+.darja-closing { text-align: center; background: linear-gradient(115deg, var(--brand-saffron-light), #ff8b58 55%, #fb624b); }
+.darja-closing .darja-actions { justify-content: center; margin-top: 24px; }
+
+.darja-in-view { animation: darja-rise 700ms cubic-bezier(.2, .65, .25, 1) both; }
+
+.darja-home[data-motion="paused"] .darja-in-view { animation: none; }
+
+@keyframes darja-photo-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes darja-rise {
+  from { opacity: .35; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+  .darja-carousel-layout { grid-template-columns: 1fr; }
+  .darja-carousel-copy { gap: 13px; }
+  .darja-carousel-tagline { font-size: clamp(2.2rem, 9vw, 4.4rem); }
+  .darja-carousel-logo { width: 48px; }
+  .darja-carousel-tagline::after { margin-top: 8px; }
+  .darja-hero-bottom { justify-content: space-between; row-gap: 4px; }
+  .darja-collection-grid, .darja-portrait-layout { grid-template-columns: minmax(0, 1fr); }
+  .darja-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .darja-product-grid .product-info { padding-inline: 10px; }
+  .darja-portrait-strip { padding-block: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .darja-carousel-photo img, .darja-tagline-current, .darja-in-view { animation: none; }
+  .darja-button, .darja-collection-tile img { transition: none; }
+  .darja-button:hover, .darja-collection-tile:hover img { transform: none; }
+}
+
+.darja-carousel::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -18%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 74% 35%, rgb(255 138 50 / 29%), transparent 44%);
+  animation: darja-sweep 4.5s ease-out both;
+}
+
+.darja-carousel-tagline { text-wrap: balance; }
+.darja-in-view { animation-delay: var(--reveal-delay, 0ms); }
+.darja-product-grid > div { min-width: 0; display: grid; }
+
+.darja-everyday, .darja-story { padding-block: clamp(54px, 8vw, 120px); }
+.darja-everyday { background: var(--brand-cream); }
+
+.darja-everyday-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2.5vw, 32px);
+  margin-top: 30px;
+}
+
+.darja-everyday-card {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+  border-radius: 18px;
+  background: var(--surface-color);
+}
+
+.darja-everyday-photo { aspect-ratio: 6 / 5; overflow: hidden; background: var(--brand-peach); }
+.darja-everyday-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 36%; transition: transform 550ms ease; }
+
+.darja-everyday-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: clamp(12px, 2vw, 24px);
+}
+
+.darja-everyday-label h3 { color: inherit; margin: 0 0 4px; }
+.darja-everyday-label p { color: var(--text-medium); margin: 0; }
+.darja-everyday-label svg { color: var(--primary); flex: none; transition: transform 250ms ease; }
+.darja-everyday-card:is(:hover, :focus-visible) img { transform: scale(1.055); }
+.darja-everyday-card:is(:hover, :focus-visible) svg { transform: translate(3px, -3px); }
+
+.darja-story { background: var(--bg-color); }
+.darja-story-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 6vw, 86px); align-items: center; }
+.darja-story-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-bottom: 18px; }
+.darja-story-photos img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 14%; border-radius: 80px 80px 14px 14px; border: 1px solid var(--border-dark); }
+.darja-story-copy { --reveal-delay: 135ms; }
+.darja-story-copy .darja-display { font-size: clamp(2.55rem, 5vw, 5rem); }
+.darja-story-copy p:not(.darja-story-eyebrow) { max-width: 48ch; color: var(--text-medium); margin: 18px 0 20px; }
+.darja-story-eyebrow { color: var(--primary); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin-bottom: 12px; }
+
+.darja-recognition {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 24px;
+  margin-top: clamp(26px, 5vw, 60px);
+  border-block: 1px solid var(--border-dark);
+  padding-block: 15px;
+}
+
+.darja-recognition h3 { margin: 0; }
+.darja-recognition ul { display: flex; flex-wrap: wrap; gap: 7px 18px; color: var(--text-medium); }
+
+@keyframes darja-sweep {
+  from { opacity: .35; transform: translate3d(-12%, 6%, 0); }
+  to { opacity: 1; transform: translate3d(4%, -3%, 0); }
+}
+
+.darja-home[data-motion="paused"] .darja-carousel::before,
+.darja-home[data-motion="paused"] .darja-carousel-photo img,
+.darja-home[data-motion="paused"] .darja-tagline-current { animation: none; }
+
+@media (max-width: 760px) {
+  .darja-everyday-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .darja-story-layout { grid-template-columns: 1fr; }
+  .darja-story-photos { width: min(100%, 450px); }
+}
+
+@media (max-width: 440px) {
+  .darja-everyday-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .darja-carousel::before { animation: none; }
+  .darja-everyday-card img, .darja-everyday-label svg { transition: none; }
+  .darja-everyday-card:is(:hover, :focus-visible) img,
+  .darja-everyday-card:is(:hover, :focus-visible) svg { transform: none; }
+}
+
+.darja-scroll-progress { display: none; }
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .darja-home[data-motion='on'] .darja-scroll-progress {
+      display: block;
+      position: fixed;
+      z-index: 102;
+      inset: 0 0 auto;
+      height: 3px;
+      pointer-events: none;
+      background: var(--brand-gradient);
+      transform-origin: left;
+      animation: darja-scroll-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+
+    .darja-home[data-motion='on'] .darja-story-photos img {
+      animation: darja-portrait-drift linear both;
+      animation-timeline: view(block);
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
+
+@keyframes darja-scroll-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes darja-portrait-drift {
+  from { translate: 0 12px; }
+  to { translate: 0 -12px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .darja-collection-tile { transition: box-shadow 350ms ease; }
+  .darja-collection-tile :is(.darja-collection-label, .darja-round-arrow) { transition: transform 350ms cubic-bezier(.2, .7, .3, 1), background-color 350ms ease; }
+  .darja-home[data-motion='on'] .darja-collection-tile:is(:hover, :focus-visible) { box-shadow: 0 18px 30px #48221630; }
+  .darja-home[data-motion='on'] .darja-collection-tile:is(:hover, :focus-visible) img { transform: scale(1.035); }
+  .darja-home[data-motion='on'] .darja-collection-tile:is(:hover, :focus-visible) .darja-collection-label { transform: translateY(-6px); }
+  .darja-home[data-motion='on'] .darja-collection-tile:is(:hover, :focus-visible) .darja-round-arrow {
+    transform: rotate(8deg) scale(1.08);
+    background-color: #ffd4ab;
+  }
+}
+
+@media (max-width: 760px) {
+  .darja-wrap { width: calc(100% - 28px); }
+  .darja-carousel-layout { padding-top: 17px; gap: 14px; }
+  .darja-carousel-copy { justify-items: center; text-align: center; gap: 10px; }
+  .darja-carousel-brand p { font-size: .75rem; }
+  .darja-carousel-logo { display: none; }
+  .darja-carousel-tagline { font-size: clamp(1.85rem, 7.5vw, 3.4rem); }
+  .darja-carousel-tagline::after { justify-self: center; height: 3px; }
+  .darja-carousel .darja-actions { justify-content: center; }
+  .darja-carousel .darja-button { min-height: 44px; padding-inline: 13px; font-size: .875rem; }
+  .darja-carousel-photo {
+    width: min(100%, 480px);
+    justify-self: center;
+    aspect-ratio: 1 / 1.02;
+    border-radius: 24px 24px 14px 14px;
+  }
+  .darja-hero-bottom { justify-content: center; padding-block: 6px 12px; }
+  .darja-scroll { display: none; }
+
+  .darja-collections, .darja-featured, .darja-everyday, .darja-portraits,
+  .darja-story, .darja-closing { padding-block: clamp(34px, 8vw, 60px); }
+  .darja-display { font-size: clamp(2.25rem, 7.5vw, 4rem); letter-spacing: -.06em; }
+  .darja-collection-grid, .darja-product-grid, .darja-everyday-grid { margin-top: 18px; }
+  .darja-collection-grid { gap: 12px; }
+  .darja-collection-tile { min-height: 0; border-radius: 16px; }
+  .darja-collection-adults { aspect-ratio: 1412 / 1086; }
+  .darja-collection-adults img { object-fit: contain; }
+  .darja-home[data-motion='on'] .darja-collection-adults:is(:hover, :focus-visible) img { transform: none; }
+  .darja-collection-label { align-items: center; padding: 12px; font-size: clamp(1.125rem, 5vw, 1.8rem); }
+  .darja-round-arrow { width: 36px; height: 36px; }
+  .darja-product-grid { gap: 12px 10px; }
+  .darja-everyday-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: clamp(210px, 61vw, 320px);
+    gap: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding: 5px 5px 10px;
+    margin-inline: -5px;
+    scroll-padding-inline: 5px;
+  }
+  .darja-everyday-card { scroll-snap-align: start; }
+}

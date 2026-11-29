@@ -1,0 +1,87 @@
+.site-footer {
+  --footer-cream: var(--brand-cream);
+  --footer-muted: var(--brand-peach);
+  --footer-accent: var(--brand-saffron-light);
+  background: radial-gradient(ellipse at left top, #52231b, transparent 70%), var(--brand-night);
+  border-top: 1px solid var(--brand-dark-border);
+  color: var(--footer-cream);
+  font-family: 'Space Grotesk', 'Avenir Next', var(--font-family);
+  padding-block: clamp(38px, 6vw, 74px) 14px;
+}
+
+.site-footer-main {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  gap: clamp(24px, 6vw, 80px);
+  padding-bottom: clamp(24px, 4vw, 44px);
+}
+
+.site-footer-brand { display: flex; align-items: flex-start; gap: 16px; }
+.site-footer-logo { display: block; flex: none; overflow: hidden; border-radius: 14px; background: #fff; }
+.site-footer-logo img { display: block; object-fit: contain; }
+
+.site-footer-brand-name {
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  line-height: 1.05;
+  margin: 3px 0 7px;
+}
+
+.site-footer-description { color: var(--footer-muted); font-size: .94rem; margin: 0; max-width: 29ch; }
+
+.site-footer-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 4vw, 46px);
+}
+
+.site-footer-nav h2 {
+  color: var(--footer-cream);
+  font-size: 1rem;
+  margin: 0 0 7px;
+}
+
+.site-footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: .92rem;
+  color: var(--footer-muted);
+  transition: color 160ms ease;
+}
+
+.site-footer-nav a svg { flex: none; }
+.site-footer-nav a:is(:hover, [aria-current="page"]) { color: var(--footer-accent); }
+.site-footer :focus-visible { outline: 2px solid var(--footer-accent); outline-offset: 3px; }
+
+.site-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 15px;
+  padding-top: 12px;
+  border-top: 1px solid var(--brand-dark-border);
+  color: var(--footer-muted);
+}
+
+.site-footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 12px;
+  border: 1px solid var(--brand-dark-border);
+  border-radius: 100px;
+  color: var(--footer-cream);
+  font: inherit;
+  font-size: .85rem;
+}
+
+.site-footer-top:hover { background: var(--footer-accent); color: var(--brand-night); }
+
+@media (max-width: 680px) {
+  .site-footer-main { grid-template-columns: 1fr; }
+}

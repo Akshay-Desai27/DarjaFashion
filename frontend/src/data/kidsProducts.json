@@ -1,0 +1,1218 @@
+[
+  {
+    "id": 1,
+    "name": "Aaich Kokaru",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Aaich-Kokaru/Sky-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Aaich-Kokaru/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Aaich-Kokaru/Black.png"
+      },
+      {
+        "color": "Blue",
+        "image": "/products/kids/Aaich-Kokaru/Blue.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Aaich-Kokaru/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Aaich-Kokaru/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Aaich-Kokaru/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Aaich-Kokaru/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Aaich-Kokaru/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Aaich-Kokaru/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Aaich-Kokaru/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Aaich-Kokaru/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Aaich Sheput",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Aaich-Sheput/Green.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Aaich-Sheput/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Aaich-Sheput/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Aaich-Sheput/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Aaich-Sheput/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Aaich-Sheput/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Aaich-Sheput/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Aaich-Sheput/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Aaich-Sheput/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Aaich-Sheput/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Aaich-Sheput/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Alexa Do My Homework",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Alexa-Do-My-Homework/Red.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Alexa-Do-My-Homework/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Alexa-Do-My-Homework/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Alexa-Do-My-Homework/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Alexa-Do-My-Homework/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Alexa-Do-My-Homework/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Alexa-Do-My-Homework/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Alexa-Do-My-Homework/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Alexa-Do-My-Homework/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Alexa-Do-My-Homework/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Alexa-Do-My-Homework/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ali Lahar Kela Kahar",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Ali-Lahar-Kela-Kahar/Red.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Ali-Lahar-Kela-Kahar/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Amchya Sarkhe Shodhun Sapdnar Nahi",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Red.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Amchya-Sarkhe-Shodhun-Sapdnar-Nahi/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Asta Vyast Khaun Piyun Mast",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Navy-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Asta-Vyast-Khaun-Piyun-Mast/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Babancha Bokya",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Babancha-Bokya/White.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Babancha-Bokya/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Babancha-Bokya/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Babancha-Bokya/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Babancha-Bokya/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Babancha-Bokya/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Babancha-Bokya/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Babancha-Bokya/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Babancha-Bokya/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Babancha-Bokya/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Babancha-Bokya/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Bhavishyat Itihas Ghadavnar",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Royal-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Bhavishyat-Itihas-Ghadavnar/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bindhas Bedhadak",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Bindhas-Bedhadak/Royal-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Bindhas-Bedhadak/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Bindhas-Bedhadak/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Bindhas-Bedhadak/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Bindhas-Bedhadak/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Bindhas-Bedhadak/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Bindhas-Bedhadak/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Bindhas-Bedhadak/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Bindhas-Bedhadak/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Bindhas-Bedhadak/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Bindhas-Bedhadak/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chota Packet Bada Dhamaka",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": true,
+    "image": "/products/kids/Chota-Packet-Bada-Dhamaka/White.png",
+    "variants": [
+      {
+        "color": "Black",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Green.png"
+      },
+      {
+        "color": "Light Grey",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Light-Grey.png"
+      },
+      {
+        "color": "Maroon",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Maroon.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Navy-Blue.png"
+      },
+      {
+        "color": "Ocean Blue",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Ocean-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Red.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Chota-Packet-Bada-Dhamaka/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Dambis",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Dambis/Royal-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Dambis/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Dambis/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Dambis/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Dambis/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Dambis/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Dambis/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Dambis/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Dambis/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Dambis/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Dambis/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Gaal Odhayche Paise Padtil",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Navy-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Gaal-Odhayche-Paise-Padtil/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Gubgubit",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Gubgubit/Green.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Gubgubit/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Gubgubit/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Gubgubit/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Gubgubit/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Gubgubit/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Gubgubit/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Gubgubit/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Gubgubit/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Gubgubit/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Gubgubit/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Khatya Pitya Gharache",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Khatya-Pitya-Gharache/Royal-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Khatya-Pitya-Gharache/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Khatya-Pitya-Gharache/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Khodkar",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Khodkar/White.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Khodkar/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Khodkar/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Khodkar/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Khodkar/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Khodkar/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Khodkar/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Khodkar/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Khodkar/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Khodkar/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Khodkar/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Khup Shant Ahe Mi",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Khup-Shant-Ahe-Mi/Yellow.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Khup-Shant-Ahe-Mi/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Lay Agau",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Lay-Agau/Baby-Pink.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Lay-Agau/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Lay-Agau/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Lay-Agau/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Lay-Agau/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Lay-Agau/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Lay-Agau/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Lay-Agau/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Lay-Agau/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Lay-Agau/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Lay-Agau/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Mazi Tulana Itaranshi Nako",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": true,
+    "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Sky-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Mazi-Tulana-Itaranshi-Nako/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Mazyashi Nit Bolaych",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": true,
+    "image": "/products/kids/Mazyashi-Nit-Bolaych/Green.png",
+    "variants": [
+      {
+        "color": "Black",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Green.png"
+      },
+      {
+        "color": "Grey",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Grey.png"
+      },
+      {
+        "color": "Maroon",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Maroon.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Red.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Mazyashi-Nit-Bolaych/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Papa Ki Pari",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Papa-Ki-Pari/Red.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Papa-Ki-Pari/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Papa-Ki-Pari/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Papa-Ki-Pari/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Papa-Ki-Pari/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Papa-Ki-Pari/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Papa-Ki-Pari/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Papa-Ki-Pari/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Papa-Ki-Pari/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Papa-Ki-Pari/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Papa-Ki-Pari/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Radubai",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Radubai/Sky-Blue.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Radubai/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Radubai/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Radubai/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Radubai/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Radubai/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Radubai/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Radubai/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Radubai/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Radubai/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Radubai/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Rusubai",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": false,
+    "image": "/products/kids/Rusubai/Green.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Rusubai/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Rusubai/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Rusubai/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Rusubai/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Rusubai/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Rusubai/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Rusubai/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Rusubai/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Rusubai/White.png"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Shantit Kranti",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": true,
+    "image": "/products/kids/Shantit-Kranti/Baby-Pink.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Shantit-Kranti/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Shantit-Kranti/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Shantit-Kranti/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Shantit-Kranti/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Shantit-Kranti/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Shantit-Kranti/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Shantit-Kranti/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Shantit-Kranti/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Shantit-Kranti/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Shantit-Kranti/Yellow.png"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Vaghoba",
+    "category": "Kids",
+    "basePrice": "499",
+    "salePrice": "399",
+    "isNew": true,
+    "image": "/products/kids/Vaghoba/Yellow.png",
+    "variants": [
+      {
+        "color": "Baby Pink",
+        "image": "/products/kids/Vaghoba/Baby-Pink.png"
+      },
+      {
+        "color": "Black",
+        "image": "/products/kids/Vaghoba/Black.png"
+      },
+      {
+        "color": "Green",
+        "image": "/products/kids/Vaghoba/Green.png"
+      },
+      {
+        "color": "Lilac",
+        "image": "/products/kids/Vaghoba/Lilac.png"
+      },
+      {
+        "color": "Navy Blue",
+        "image": "/products/kids/Vaghoba/Navy-Blue.png"
+      },
+      {
+        "color": "Red",
+        "image": "/products/kids/Vaghoba/Red.png"
+      },
+      {
+        "color": "Royal Blue",
+        "image": "/products/kids/Vaghoba/Royal-Blue.png"
+      },
+      {
+        "color": "Sky Blue",
+        "image": "/products/kids/Vaghoba/Sky-Blue.png"
+      },
+      {
+        "color": "White",
+        "image": "/products/kids/Vaghoba/White.png"
+      },
+      {
+        "color": "Yellow",
+        "image": "/products/kids/Vaghoba/Yellow.png"
+      }
+    ]
+  }
+]

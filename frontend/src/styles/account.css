@@ -1,0 +1,39 @@
+.account-heading, .account-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.account-heading p { margin: 7px 0 0; }
+.account-heading .checkout-back { min-height: 44px; }
+.account-grid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.6fr); gap: clamp(14px, 3vw, 28px); align-items: start; }
+.account-contact p, .account-tracking a, .account-order-details summary span { display: flex; align-items: center; gap: 8px; }
+.account-contact p { overflow-wrap: anywhere; }
+.account-contact svg { flex-shrink: 0; }
+.account-orders { min-width: 0; display: grid; gap: 12px; }
+.account-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.account-filters button { min-height: 40px; padding: 6px 12px; border-radius: 999px; border: 1px solid #a77b7375; background: #fff9f5; color: #632d32; font-weight: 650; cursor: pointer; }
+.account-filters button[aria-pressed='true'] { background: #7f3044; border-color: #7f3044; color: #fff; }
+.account-filters button:disabled { opacity: .55; cursor: default; }
+.account-order h3 { margin: 2px 0 0; }
+.account-order small, .account-order-date { color: #694d49; }
+.account-order-date { margin: 4px 0 0; font-size: .85rem; }
+.account-status { display: inline-block; border-radius: 20px; padding: 5px 10px; color: #60233b; background: #f3dae5; font-size: .82rem; font-weight: 700; }
+.account-status[data-status='delivered'] { background: #dcefe0; color: #235734; }
+.account-status[data-status='cancelled'] { background: #f8d8d0; color: #802e26; }
+.account-timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 15px 0; padding: 0; list-style: none; }
+.account-timeline li { position: relative; display: grid; justify-items: center; align-content: start; gap: 6px; text-align: center; color: #694d49; font-size: .74rem; }
+.account-timeline li + li::before { content: ''; position: absolute; height: 2px; width: 100%; top: 14px; right: 50%; background: #e5cfc6; z-index: 0; }
+.account-timeline li span { position: relative; display: grid; place-items: center; border-radius: 50%; height: 30px; width: 30px; background: #f1e3de; color: #694d49; }
+.account-timeline li[data-reached='true']::before, .account-timeline li[data-reached='true'] span { background: #8e3349; color: white; }
+.account-timeline li[aria-current] { font-weight: 750; }
+.account-tracking { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-block: 7px; }
+.account-tracking a { color: #7d2943; text-decoration: underline; }
+.account-order-details { border-top: 1px solid #95695647; margin-top: 10px; }
+.account-order-details summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 700; cursor: pointer; }
+.account-order-details summary::-webkit-details-marker { display: none; }
+.account-order-details[open] summary svg { transform: rotate(180deg); }
+.account-order-details address, .account-order-details p { font-style: normal; margin: 8px 0 0; }
+.account-no-orders { text-align: center; }
+@media (max-width: 700px) { .account-grid { grid-template-columns: minmax(0, 1fr); } .account-orders { grid-row: 1; } }
