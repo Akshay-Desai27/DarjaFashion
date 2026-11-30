@@ -162,8 +162,6 @@
   margin: 0;
 }
 
-.adults-collection-header > span { color: var(--brand-night); }
-
 .adults-collection-quote {
   margin: 9px 0 0;
   color: var(--brand-rust);

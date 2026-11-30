@@ -1,16 +1,17 @@
 import { bestSellersFirst } from '../utils/productBadges';
 import { useCatalog } from '../context/CatalogContext';
-import ProductCard from '../components/ProductCard';
+import PagedProductGrid from '../components/PagedProductGrid';
 import { useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, X } from 'lucide-react';
 import CelebrityPortrait from '../components/CelebrityPortrait';
+import RjSumitMerch from '../components/RjSumitMerch';
 import { featuredCelebrities as featuredPortraits } from '../data/celebrities';
 import '../styles/collection.css';
 import '../styles/celebrities.css';
 
 export default function Celebrities() {
-  const { products: catalog, celebrityPhotos: celebrities } = useCatalog();
+  const { products: catalog, celebrityPhotos: celebrities, celebrityMerch } = useCatalog();
   const featuredCelebrities = featuredPortraits.filter(photo => celebrities.some(entry => entry.number === photo.number));
   const products = catalog.filter(product => product.category === 'Celebrities');
   const gallery = useRef(null);
@@ -23,7 +24,7 @@ export default function Celebrities() {
     document.title = 'Celebrities | Darja Fashion';
     const description = document.createElement('meta');
     description.name = 'description';
-    description.content = `Explore the Darja Fashion Celebrity Showcase, a ${celebrities.length}-portrait gallery.`;
+    description.content = `Discover RJ Sumit Merch and the Kolhapur Slangs collection, then explore Darja Fashion’s ${celebrities.length}-portrait celebrity gallery.`;
     document.head.append(description);
 
     if (!window.IntersectionObserver) {
@@ -56,6 +57,11 @@ export default function Celebrities() {
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
   }, [celebrities.length]);
+
+  useEffect(() => {
+    const { hash } = window.location;
+    if (hash.startsWith('#merch-')) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [celebrityMerch]);
 
   function openProfile(profile) {
     flushSync(() => setSelected(profile));
@@ -96,12 +102,24 @@ export default function Celebrities() {
         </div>
       </section>
 
+      <RjSumitMerch />
+
+      {celebrityMerch.map(({ id, name, cover, video }) => (
+        <section className="sumit-media celebrity-merch" id={'merch-' + id} key={id} aria-labelledby={'merch-title-' + id}>
+          <div className="container celebrity-merch-layout">
+            <h2 id={'merch-title-' + id}>{name}</h2>
+            <video controls playsInline preload="none" poster={cover ?? undefined} aria-labelledby={'merch-title-' + id}>
+              <source src={video} type="video/mp4" />
+              <a href={video}>Open the merch video</a>
+            </video>
+          </div>
+        </section>
+      ))}
+
       {products.length > 0 && (
         <section className="container celebrity-gallery" aria-labelledby="celebrity-products">
           <header className="celebrity-gallery-header"><h2 id="celebrity-products">Shop celebrity tees</h2></header>
-          <div className="grid grid-cols-3 catalog-grid">
-            {bestSellersFirst(products).map(product => <ProductCard key={product.id} product={product} />)}
-          </div>
+          <PagedProductGrid products={bestSellersFirst(products)} />
         </section>
       )}
 

@@ -1,9 +1,10 @@
+import { lazy, Suspense } from 'react';
 import { CatalogProvider } from './context/CatalogContext';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import AdminDashboard from './pages/AdminDashboard';
 import MainLayout from './layouts/MainLayout';
 import Home from './pages/Home';
 import Kids from './pages/Kids';
+import ProductSearch from './pages/ProductSearch';
 import Adults from './pages/Adults';
 import Celebrities from './pages/Celebrities';
 import About from './pages/About';
@@ -18,6 +19,9 @@ import { CartProvider } from './context/CartContext';
 import { WishlistProvider } from './context/WishlistContext';
 import { ReviewProvider } from './context/ReviewContext';
 
+const AdminDashboard = lazy(() => import('./pages/AdminDashboard'));
+const AdminLogin = lazy(() => import('./pages/AdminLogin'));
+
 function App() {
   return (
     <CatalogProvider>
@@ -27,11 +31,13 @@ function App() {
         <WishlistProvider>
           <Router>
             <Routes>
-              <Route path="/admin/*" element={<AdminDashboard />} />
+              <Route path="/admin/login" element={<Suspense fallback={<p role="status">Loading admin sign-in…</p>}><AdminLogin /></Suspense>} />
+              <Route path="/admin/*" element={<Suspense fallback={<p role="status">Loading dashboard…</p>}><AdminDashboard /></Suspense>} />
               <Route path="/" element={<MainLayout />}>
                 <Route index element={<Home />} />
                 {/* We will add more routes here later */}
                 <Route path="kids" element={<Kids />} />
+                <Route path="search" element={<ProductSearch />} />
                 <Route path="adults" element={<Adults />} />
                 <Route path="celebrities" element={<Celebrities />} />
                 <Route path="about" element={<About />} />

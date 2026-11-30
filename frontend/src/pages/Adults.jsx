@@ -1,5 +1,4 @@
-import { bestSellersFirst } from '../utils/productBadges';
-import ProductCard from '../components/ProductCard';
+import CollectionPrints from '../components/CollectionPrints';
 import { useCatalog } from '../context/CatalogContext';
 import '../styles/collection.css';
 
@@ -14,13 +13,8 @@ const Adults = () => {
             <h1 id="adults-title">Adults / Unisex</h1>
             <p className="adults-collection-quote" lang="mr">पुणे तिथे काय उणे!</p>
           </div>
-          <span>{products.length} products</span>
         </header>
-        <div className="grid grid-cols-3 catalog-grid">
-          {bestSellersFirst(products).map(product => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <CollectionPrints category="Adults" products={products} />
       </div>
     </section>
   );

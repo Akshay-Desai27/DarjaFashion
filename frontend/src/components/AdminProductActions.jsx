@@ -2,16 +2,20 @@ import { useEffect, useRef, useState } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
 import { useCatalog } from '../context/CatalogContext';
 
-export const productCategories = ['Adults', 'Kids', 'Celebrities'];
+import AdminProductClassification from './AdminProductClassification';
 
 export function readImage(file) {
   if (!file?.size || file.size > 3 * 1024 * 1024) {
     throw new Error('Choose a JPEG, PNG or WebP photo up to 3 MB for each colour.');
   }
+  return readUpload(file);
+}
+
+export function readUpload(file) {
   const reader = new FileReader();
   return new Promise((resolve, reject) => {
     reader.onload = () => resolve(String(reader.result).split(',')[1]);
-    reader.onerror = () => reject(new Error('The image could not be read. Choose the file again.'));
+    reader.onerror = () => reject(new Error('The file could not be read. Choose it again.'));
     reader.readAsDataURL(file);
   });
 }
@@ -22,6 +26,7 @@ export default function AdminProductActions({ product, category, onExpired, onPu
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [extraRows, setExtraRows] = useState([]);
+  const [classificationRevision, setClassificationRevision] = useState(0);
   const removing = Boolean(product) && !colorOnly;
   const label = colorOnly ? 'Add colour photo' : removing ? 'Remove product' : 'Add product';
 
@@ -78,6 +83,7 @@ export default function AdminProductActions({ product, category, onExpired, onPu
         dialog.current.close();
         form.reset();
         setExtraRows([]);
+        setClassificationRevision(value => value + 1);
         void applyChange({ added });
         onPublished(added);
       }
@@ -105,10 +111,7 @@ export default function AdminProductActions({ product, category, onExpired, onPu
           </div> :
           <div className="admin-product-fields">
             <label className="admin-field-wide">Product name<input name="name" required maxLength={150} /></label>
-            <label>Category<select name="category" defaultValue={category} required>
-              <option value="">Choose category</option>
-              {productCategories.map(value => <option key={value}>{value}</option>)}
-            </select></label>
+            <AdminProductClassification key={classificationRevision} initialCategory={category ?? ''} />
             <label>Primary colour<input name="color" required maxLength={40} placeholder="Black" /></label>
             <label>Price (₹)<input name="price" type="number" min=".01" max="9999999.99" step=".01" required /></label>
             <label>Sale price (₹, optional)<input name="salePrice" type="number" min=".01" max="9999999.99" step=".01" /></label>
@@ -120,7 +123,7 @@ export default function AdminProductActions({ product, category, onExpired, onPu
               <label>Photo<input name={'image-' + id} type="file" accept="image/png,image/jpeg,image/webp" required /></label>
               <button type="button" disabled={busy} onClick={() => setExtraRows(rows => rows.filter(row => row !== id))}>Remove colour row</button>
             </fieldset>)}
-            <button type="button" className="admin-field-wide" disabled={busy || extraRows.length >= 5}
+            <button type="button" className="admin-field-wide" disabled={busy || extraRows.length >= 9}
               onClick={() => setExtraRows(rows => [...rows, crypto.randomUUID()])}><Plus size={16} /> Add another colour photo</button>
             <label className="admin-field-wide">Description (optional)<textarea name="description" rows={3} maxLength={2000} /></label>
           </div>}

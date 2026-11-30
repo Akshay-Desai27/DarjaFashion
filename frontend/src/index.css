@@ -329,9 +329,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   border: none;
   outline: none;
   flex: 1;
+  min-width: 0;
   font-size: 14px;
   background-color: transparent;
   color: #333;
+}
+
+.search-bar-container input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .search-bar-btn {
@@ -350,6 +356,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--text-dark);
   transition: color 0.2s;
 }
+
+.search-open-btn {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.header-container[data-search="default"] .search-open-btn { display: none; }
 
 .icon-btn:hover {
   color: var(--primary);
@@ -783,7 +799,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
   .hero-title { font-size: 2.5rem; }
   .promo-card { padding: 40px 20px; }
-  .search-bar-container { display: none; }
+  .header-container { gap: 8px; }
+  .header-container[data-search="default"] .search-bar-container { display: none; }
+  .header-container[data-search="default"] .search-open-btn { display: grid; }
+  .header-container[data-search="open"] .header-actions > .icon-btn { display: none; }
+  .search-bar-container {
+    flex: 0 1 320px;
+    min-width: 0;
+    padding: 0 3px 0 10px;
+    border-color: var(--border-dark);
+  }
+  .search-bar-container input { font-size: 1rem; }
+  .search-bar-btn { flex: 0 0 36px; height: 38px; }
+  .search-bar-btn svg { width: 18px; height: 18px; }
   .hero { min-height: 50vh; }
 }
 
@@ -876,4 +904,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+}
+
+.product-search .section-title { text-align: left; margin-bottom: 12px; overflow-wrap: anywhere; }
+.product-search .catalog-grid { margin-top: 24px; }
+
+.offline-notice {
+  margin: 0;
+  padding: 10px 16px;
+  text-align: center;
+  background: var(--brand-cream);
+  color: var(--brand-rust);
 }

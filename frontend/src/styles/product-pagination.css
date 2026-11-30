@@ -1,0 +1,5 @@
+.paged-product-grid { scroll-margin-top: 112px; }
+.product-pagination { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 28px; }
+.product-pagination span { font-size: .875rem; text-align: center; }
+.product-pagination button { min-height: 44px; padding-inline: 12px; color: var(--brand-night); background: var(--brand-cream); }
+.product-pagination button:disabled { opacity: .55; cursor: default; }

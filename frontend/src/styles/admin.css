@@ -164,6 +164,7 @@
 }
 .admin-product-dialog::backdrop { background: #10152199; }
 .admin-product-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.admin-merch-dialog fieldset { padding: 0; border: 0; min-width: 0; }
 .admin-product-fields label { display: grid; gap: 4px; font-weight: 600; }
 .admin-product-fields small { font-weight: 400; color: var(--admin-muted); }
 .admin-field-wide { grid-column: 1 / -1; }
@@ -384,3 +385,38 @@
   .admin-customer-orders li { grid-template-columns: 1fr; }
   .admin-customer-orders li > div:last-child { text-align: left; }
 }
+
+.admin-login {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--brand-cream);
+}
+
+.admin-login-card {
+  width: min(100%, 400px);
+  padding: clamp(20px, 6vw, 32px);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--border-radius-lg);
+  background: var(--surface-color);
+  box-shadow: var(--shadow-md);
+}
+
+.admin-login-card h1 { margin: 8px 0 20px; }
+.admin-login-card form { display: grid; gap: 14px; margin-bottom: 16px; }
+.admin-login-card label { display: grid; gap: 5px; font-weight: 600; }
+.admin-login-card input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-dark);
+  border-radius: var(--border-radius);
+  font: inherit;
+}
+.admin-login-card [role="alert"] { margin: 0; color: var(--primary); }
+.admin-login-card > a { color: var(--primary); text-decoration: underline; }
+.admin-login-code-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.admin-login-code-actions button { min-height: 40px; color: var(--primary); text-decoration: underline; }
+
+.admin-login-method { display: block; min-height: 40px; margin-bottom: 8px; color: var(--primary); text-decoration: underline; }

@@ -2,6 +2,7 @@ import AdminCustomerProfile from './AdminCustomerProfile';
 import AdminStockAlerts from './AdminStockAlerts';
 import AdminStock from './AdminStock';
 import AdminCelebrityPhoto from '../components/AdminCelebrityPhoto';
+import AdminCelebrityMerch from '../components/AdminCelebrityMerch';
 import AdminAbandonedCustomers from './AdminAbandonedCustomers';
 import AdminCustomerActions from '../components/AdminCustomerActions';
 import AdminOrders, { OrderAlerts } from './AdminOrders';
@@ -10,7 +11,8 @@ import { Link, NavLink, Navigate, Route, Routes, useLocation } from 'react-route
 import { ArrowDownToLine, ArrowUpRight, BarChart3, BellRing, CircleCheck, CircleDashed, CreditCard, LayoutDashboard, LogOut, Menu, Moon, Package, Boxes, Search, Settings, ShoppingBag, Sun, Truck, Users, X } from 'lucide-react';
 import { useCatalog } from '../context/CatalogContext';
 import AdminProductEdit from '../components/AdminProductEdit';
-import AdminProductActions, { productCategories } from '../components/AdminProductActions';
+import AdminProductActions from '../components/AdminProductActions';
+import { productCategories } from '../components/AdminProductClassification';
 import '../styles/admin.css';
 
 const money = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 0, maximumFractionDigits: 2 });
@@ -141,6 +143,10 @@ function Directory({ customers = false, onExpired, onCustomerCountChange }) {
         setNotice(customer.name + ' was added.');
       }} />}
       {!customers && <div className="admin-product-actions">
+        <AdminCelebrityMerch onExpired={onExpired} onAdded={merch => {
+          setCategory('Celebrities'); setQuery(''); setPage(1);
+          setNotice(merch.name + ' was published in the Celebrities merch section.');
+        }} />
         {category === 'Celebrities' && <AdminCelebrityPhoto onExpired={onExpired} onAdded={photo => {
           setQuery(''); setPage(1); setNotice(photo.caption + ' was published in the celebrity gallery.');
         }} />}
@@ -203,6 +209,7 @@ function Directory({ customers = false, onExpired, onCustomerCountChange }) {
 }
 
 export default function AdminDashboard() {
+  const { pathname, search, hash } = useLocation();
   const [overview, setOverview] = useState(null);
   const [status, setStatus] = useState('loading');
   const [error, setError] = useState('');
@@ -249,6 +256,10 @@ export default function AdminDashboard() {
     }
   }
 
+  if (status === 'unauthorized') {
+    return <Navigate to="/admin/login" replace state={{ from: { pathname, search, hash } }} />;
+  }
+
   return <div className="darja-admin" data-theme={dark ? 'dark' : 'light'}>
     <aside className="darja-admin-sidebar" data-menu-open={menuOpen}
       onKeyDown={event => { if (event.key === 'Escape') setMenuOpen(false); }}>
@@ -274,7 +285,6 @@ export default function AdminDashboard() {
       <div className="darja-admin-content">
         {error && <p role="alert">{error}</p>}
         {status === 'loading' && <p role="status">Loading dashboard…</p>}
-        {status === 'unauthorized' && <section className="admin-panel admin-integrations"><h1>Sign in to continue</h1><Link to="/account">Go to sign-in <ArrowUpRight size={16} /></Link></section>}
         {status === 'error' && <section className="admin-panel admin-integrations"><p role="alert">The dashboard couldn’t connect.</p><button type="button" onClick={() => { setStatus('loading'); setReload(reload + 1); }}>Retry</button></section>}
         {status === 'ready' && <OrderAlerts onExpired={setUnauthorized} onUpdate={setOrderRevision} />}
         {status === 'ready' && <Routes>

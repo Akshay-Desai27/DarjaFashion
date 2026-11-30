@@ -32,6 +32,12 @@ async function findCustomer(email) {
     ORDER BY email = ? DESC, id LIMIT 1`, [email, email]);
 }
 
+async function findAdmin(email) {
+  await ready;
+  return get(`SELECT users.id, users.password FROM users JOIN admin_roles ON user_id = users.id
+    WHERE email = ? COLLATE NOCASE ORDER BY email = ? DESC, users.id LIMIT 1`, [email, email]);
+}
+
 function signedIn(user) {
   const { id, name, email, first_name, last_name, contact_number } = user;
   return { token: jwt.sign({ id, email }, JWT_SECRET, { expiresIn: '24h' }),
@@ -66,27 +72,28 @@ router.post('/register', async (req, res) => {
 router.post('/send-otp', async (req, res) => {
   const email = normalizeEmail(req.body?.email);
   const { purpose = 'login' } = req.body ?? {};
-  if (!validEmail(email) || !['login', 'signup'].includes(purpose)) {
+  if (!validEmail(email) || !['login', 'signup', 'admin-login'].includes(purpose)) {
     return res.status(400).json({ message: 'Enter a valid email address.' });
   }
-  if (purpose === 'login') {
-    await ready;
-    const admin = await get(`SELECT users.id FROM users JOIN admin_roles ON user_id = users.id
-      WHERE email = ? COLLATE NOCASE`, [email]);
-    if (admin) return res.json({ passwordRequired: true });
+
+  const admin = purpose !== 'signup' && await findAdmin(email);
+  if (purpose === 'admin-login' && !admin) {
+    return res.json({ message: 'If the address has admin access, a verification code will be sent.' });
   }
-  if (purpose === 'login' && localLoginCodeEnabled(req)) {
+  const adminVerification = Boolean(admin);
+
+  if (!adminVerification && purpose === 'login' && localLoginCodeEnabled(req)) {
     if (!await findCustomer(email)) return res.status(404).json({ message: 'No customer account for this email. Sign up first.' });
     return res.json({ localCode: true });
   }
-  const result = await sendCode(email, purpose, req.ip);
+  const result = await sendCode(email, adminVerification ? 'admin-login' : purpose, req.ip);
   if (result === 'limited') return res.status(429).json({ message: 'Please wait before requesting another code.' });
   if (result === 'unavailable') return res.status(503).json({
     message: purpose === 'signup'
       ? 'Sign-up requires email verification. We couldn’t send a code right now.'
       : 'We couldn’t send a sign-in code. Please try again later.',
   });
-  res.json({ message: 'Verification code sent.' });
+  res.json({ message: 'Verification code sent.', adminVerification });
 });
 
 router.post('/verify-otp', async (req, res) => {
@@ -124,10 +131,29 @@ router.get('/profile', requireCustomer, (req, res) => {
 
 router.use('/orders', requireCustomer, require('./orders').customerOrders);
 
-// Login User
-router.post('/login', async (req, res) => {
+router.post('/admin/verify-otp', async (req, res) => {
   if (!req.is('application/json')) return res.sendStatus(415);
-  const { email, password } = req.body ?? {};
+  res.set('Cache-Control', 'no-store');
+  const email = normalizeEmail(req.body?.email);
+  const otp = req.body?.otp;
+  if (!validEmail(email) || !validCode(otp) || !verifyCode(email, 'admin-login', otp)) {
+    return res.status(400).json({ message: 'The verification code is invalid or expired.' });
+  }
+
+  const admin = await findAdmin(email);
+  if (!admin || !await startAdminSession(req, res, admin)) return res.sendStatus(403);
+  res.json({ destination: '/admin/dashboard' });
+});
+
+router.post('/admin/login', async (req, res) => {
+  if (!req.is('application/json')) return res.sendStatus(415);
+  res.set('Cache-Control', 'no-store');
+  const email = normalizeEmail(req.body?.email);
+  const password = req.body?.password;
+  if (!validEmail(email) || typeof password !== 'string' || !password || Buffer.byteLength(password) > 72) {
+    return res.status(400).json({ message: 'Enter a valid email and password.' });
+  }
+
   const now = Date.now();
   for (const [ip, entry] of passwordAttempts) {
     if (entry.expires <= now) passwordAttempts.delete(ip);
@@ -137,18 +163,11 @@ router.post('/login', async (req, res) => {
   attempts.count++;
   passwordAttempts.set(req.ip, attempts);
 
-  if (typeof email !== 'string' || typeof password !== 'string' || !email || !password || Buffer.byteLength(password) > 72) {
-    return res.status(400).json({ message: 'Email and password are required.' });
-  }
-
-  await ready;
-  const normalizedEmail = normalizeEmail(email);
-  const user = await get(`SELECT users.* FROM users JOIN admin_roles ON user_id = users.id
-    WHERE email = ? COLLATE NOCASE ORDER BY email = ? DESC, id LIMIT 1`, [normalizedEmail, normalizedEmail]);
-  if (!passwordHash.test(user?.password ?? '') || !await bcrypt.compare(password, user.password)) {
+  const admin = await findAdmin(email);
+  if (!passwordHash.test(admin?.password ?? '') || !await bcrypt.compare(password, admin.password)) {
     return res.status(401).json({ message: 'Invalid email or password.' });
   }
-  if (!await startAdminSession(req, res, user)) return res.sendStatus(403);
+  if (!await startAdminSession(req, res, admin)) return res.sendStatus(403);
   res.json({ destination: '/admin/dashboard' });
 });
 

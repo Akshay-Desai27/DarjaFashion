@@ -7,7 +7,6 @@ import { ArrowRight, ChevronDown, Eye, EyeOff } from 'lucide-react';
 
 const Login = () => {
   const [step, setStep] = useState(1);
-  const [loginPassword, setLoginPassword] = useState('');
   const [loginEmail, setLoginEmail] = useState('');
   const [localCode, setLocalCode] = useState(false);
   const [otp, setOtp] = useState('');
@@ -25,8 +24,6 @@ const Login = () => {
   const [isLoading, setIsLoading] = useState(false);
   const { login, user, logout } = useContext(AuthContext);
   const navigate = useNavigate();
-
-  const [usePassword, setUsePassword] = useState(false);
 
   if (user) return <AccountProfile key={user.id} user={user} logout={logout} />;
 
@@ -55,8 +52,8 @@ const Login = () => {
 
   const sendCode = async (address, purpose) => {
     const result = await request('send-otp', { email: address, purpose });
-    if (purpose === 'login' && result.passwordRequired) {
-      setUsePassword(true);
+    if (purpose === 'login' && result.adminVerification) {
+      navigate('/admin/login', { replace: true, state: { sentTo: address.trim() } });
       return;
     }
     setLocalCode(result.localCode === true);
@@ -66,14 +63,7 @@ const Login = () => {
 
   const handleContinueWithEmail = event => {
     event.preventDefault();
-    runAuthAction(async () => {
-      if (usePassword) {
-        const data = await request('login', { email: loginEmail, password: loginPassword });
-        navigate(data.destination, { replace: true });
-      } else {
-        await sendCode(loginEmail, 'login');
-      }
-    });
+    runAuthAction(() => sendCode(loginEmail, 'login'));
   };
 
   const handleVerify = event => {
@@ -138,7 +128,7 @@ const Login = () => {
           {step === 4 ? 'Create your account' : step === 2 || step === 5 ? 'Verify your email' : 'Welcome back'}
         </h2>
         <p style={{ color: '#6b7280', fontSize: '14px', marginBottom: '20px' }}>
-          {step === 1 && (usePassword ? 'Enter your password to sign in.' : 'Enter your email to continue.')}
+          {step === 1 && 'Enter your email to continue.'}
         </p>
         
         {error && (
@@ -167,8 +157,6 @@ const Login = () => {
                 value={loginEmail} 
                 onChange={event => {
                   setLoginEmail(event.target.value);
-                  setUsePassword(false);
-                  setLoginPassword('');
                   setError('');
                 }}
                 autoComplete="username"
@@ -186,15 +174,6 @@ const Login = () => {
                 }}
               />
             </div>
-
-            {/* Continue Button */}
-            {usePassword && (
-              <label>
-                Password
-                <input style={{ display: 'block', width: '100%', padding: '12px 15px', border: '1px solid #ddd', borderRadius: '12px' }} type="password" value={loginPassword}
-                  autoComplete="current-password" required onChange={event => setLoginPassword(event.target.value)} />
-              </label>
-            )}
 
             <button 
               type="submit" 
@@ -215,7 +194,7 @@ const Login = () => {
                 boxShadow: '0 4px 14px rgba(255, 69, 0, 0.3)'
               }}
             >
-              {usePassword ? 'Sign in' : 'Continue'}
+              Continue
               <div style={{
                 position: 'absolute',
                 right: '10px',
@@ -429,7 +408,7 @@ const Login = () => {
           </form>
         )}
 
-        {step === 1 && !usePassword && (
+        {step === 1 && (
           <>
             <div style={{ textAlign: 'center', marginTop: '20px' }}>
               <span style={{ color: '#4b5563', fontSize: '14px' }}>Don't have an account? </span>

@@ -2,7 +2,8 @@ import { productBadgeLabels } from '../utils/productBadges';
 import { useRef, useState } from 'react';
 import { Pencil } from 'lucide-react';
 import { useCatalog } from '../context/CatalogContext';
-import { productCategories, readImage } from './AdminProductActions';
+import { readImage } from './AdminProductActions';
+import AdminProductClassification from './AdminProductClassification';
 
 const defaultSizes = ['XS-36', 'S-38', 'M-40', 'L-42', 'XL-44', '2XL-44'];
 
@@ -11,6 +12,7 @@ export default function AdminProductEdit({ product, disabled, onExpired, onSaved
   const { applyChange } = useCatalog();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const [classificationRevision, setClassificationRevision] = useState(0);
 
   async function submit(event) {
     event.preventDefault();
@@ -42,6 +44,7 @@ export default function AdminProductEdit({ product, disabled, onExpired, onSaved
     <button type="button" disabled={disabled} aria-label={'Edit ' + product.name} onClick={() => {
       setError('');
       dialog.current.querySelector('form').reset();
+      setClassificationRevision(value => value + 1);
       dialog.current.showModal();
     }}><Pencil size={16} /> Edit</button>
     <dialog ref={dialog} className="admin-product-dialog" aria-label="Edit product"
@@ -50,9 +53,7 @@ export default function AdminProductEdit({ product, disabled, onExpired, onSaved
         <h2>Edit product</h2>
         <fieldset className="admin-product-fields" disabled={busy} style={{ border: 0, padding: 0, minWidth: 0 }}>
           <label className="admin-field-wide">Product name<input name="name" defaultValue={product.name} required maxLength={150} /></label>
-          <label className="admin-field-wide">Category<select name="category" defaultValue={product.category} required>
-            {productCategories.map(value => <option key={value}>{value}</option>)}
-          </select></label>
+          <AdminProductClassification key={classificationRevision} initialCategory={product.category} product={product} />
           <label>Price (₹)<input name="price" type="number" min=".01" max="9999999.99" step=".01" defaultValue={product.basePrice} required /></label>
           <label>Sale price (₹, optional)<input name="salePrice" type="number" min=".01" max="9999999.99" step=".01" defaultValue={product.salePrice ?? ''} /></label>
           <label className="admin-field-wide">Sizes, separated by commas<input name="sizes" defaultValue={(product.sizes ?? defaultSizes).join(', ')} required maxLength={440} /></label>

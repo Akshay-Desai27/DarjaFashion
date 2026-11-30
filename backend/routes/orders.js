@@ -96,11 +96,11 @@ async function checkoutProduct(id, source) {
       sizes: usualSizes, unitPaise: Math.round(Number(bundledProduct.salePrice || bundledProduct.basePrice) * 100) };
   } else {
     if (!id.startsWith('p-') || !uuid.test(id.slice(2))) return null;
-    const row = await get(`SELECT name, category, color, sizes, extra_colors, COALESCE(sale_price, base_price) AS unitPaise
+    const row = await get(`SELECT name, category, color, sizes, extra_color_names, COALESCE(sale_price, base_price) AS unitPaise
       FROM catalog_products WHERE id = ? AND archived_at IS NULL`, [id]);
     if (!row) return null;
     product = { ...row, image: '/api/catalog/images/' + id,
-      colors: [row.color, ...await additionalColors(id, row.extra_colors)], sizes: JSON.parse(row.sizes) };
+      colors: [row.color, ...await additionalColors(id, row.extra_color_names)], sizes: JSON.parse(row.sizes) };
   }
   const edit = await productEdit(id);
   return edit ? { ...product, ...edit, unitPaise: Math.round((edit.salePrice ?? edit.basePrice) * 100) } : product;

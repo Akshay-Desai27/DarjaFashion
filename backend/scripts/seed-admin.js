@@ -5,13 +5,15 @@ const { get, run, ready } = require('../services/adminSession');
 
 async function seed() {
   const email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
-  const password = process.env.ADMIN_PASSWORD;
-  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !password ||
-      password.length < 14 || Buffer.byteLength(password) > 72) {
-    throw new Error('Set ADMIN_EMAIL and an ADMIN_PASSWORD of at least 14 characters and at most 72 bytes.');
+  if (!email || email.length > 254 || !/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email)) {
+    throw new Error('Set ADMIN_EMAIL to a valid email address.');
   }
+  const password = process.env.ADMIN_PASSWORD;
+  if (password && (password.length < 14 || Buffer.byteLength(password) > 72)) {
+    throw new Error('Use an ADMIN_PASSWORD of at least 14 characters and at most 72 bytes.');
+  }
+  const hash = password ? await bcrypt.hash(password, 12) : null;
   await ready;
-  const hash = await bcrypt.hash(password, 12);
   await run('BEGIN IMMEDIATE');
   try {
     if (await get('SELECT user_id FROM admin_roles LIMIT 1')) throw new Error('An administrator already exists.');

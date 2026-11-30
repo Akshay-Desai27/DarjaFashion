@@ -385,3 +385,15 @@ body:has(.celebrity-dialog[open]) {
   .celebrity-close,
   .celebrity-profile-nav button { transition: none; }
 }
+
+.celebrity-merch { border-top: 1px solid var(--border-dark); }
+.celebrity-merch-layout { overflow-wrap: anywhere; }
+.celebrity-merch video {
+  display: block;
+  width: min(100%, 720px);
+  max-height: min(75svh, 720px);
+  min-height: 180px;
+  border-radius: 10px;
+  background: var(--brand-night);
+  object-fit: contain;
+}

@@ -1,0 +1,40 @@
+.collection-print-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.collection-print-filters button {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid var(--brand-dark-border);
+  border-radius: 999px;
+  color: var(--brand-night);
+  background: var(--brand-cream);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.collection-print-filters button[aria-pressed="true"] {
+  color: white;
+  background: var(--brand-red-hover);
+  border-color: var(--brand-red-hover);
+}
+
+.collection-print-filters button:hover:not([aria-pressed="true"]) {
+  background: var(--brand-peach);
+}
+
+.collection-print-status {
+  margin: 10px 0 18px;
+  color: var(--brand-night);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .collection-print-filters { gap: 6px; }
+  .collection-print-filters button { padding-inline: 10px; font-size: .8125rem; }
+}

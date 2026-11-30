@@ -1,0 +1,157 @@
+.sumit-poster {
+  --sumit-ink: #271910;
+  --sumit-paper: #f7e9cd;
+  --sumit-rust: #9b2e1f;
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  min-height: calc(100svh - var(--header-height));
+  background: var(--sumit-paper);
+  color: var(--sumit-ink);
+}
+
+.sumit-poster-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(20px, 4vh, 42px);
+  padding: clamp(28px, 5vw, 90px);
+  font-family: 'Space Grotesk', var(--font-family);
+}
+
+.sumit-poster-credit {
+  margin: 0;
+  padding-bottom: 9px;
+  border-bottom: 2px solid currentColor;
+  color: var(--sumit-rust);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.sumit-poster-title {
+  margin: 0 0 10px;
+  color: var(--sumit-ink);
+  font-size: clamp(1.4rem, 3vw, 2.65rem);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+.sumit-poster-name {
+  margin: 0;
+  color: var(--sumit-rust);
+  font-size: clamp(3rem, 6.25vw, 7rem);
+  line-height: .85;
+  font-weight: 700;
+  letter-spacing: -.075em;
+  text-transform: uppercase;
+}
+
+.sumit-poster-name span { display: block; }
+
+.sumit-poster-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 15px;
+  border: 1px solid var(--sumit-ink);
+  border-radius: 3px;
+  color: var(--sumit-paper);
+  background: var(--sumit-ink);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.sumit-poster-link:hover { color: var(--sumit-paper); background: var(--sumit-rust); }
+
+.sumit-poster-photos {
+  position: relative;
+  isolation: isolate;
+  min-height: 0;
+  background: #353a24;
+}
+
+.sumit-poster-main {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+
+.sumit-poster-inset {
+  position: absolute;
+  bottom: clamp(20px, 5vh, 50px);
+  right: clamp(14px, 3vw, 42px);
+  width: clamp(110px, 17%, 195px);
+  height: auto;
+  border: 5px solid var(--sumit-paper);
+  box-shadow: 0 7px 22px rgb(20 15 8 / 32%);
+  transform: rotate(6deg);
+}
+
+.sumit-media {
+  padding-block: clamp(32px, 6vw, 90px);
+  background: #f9f1e4;
+  color: #271910;
+  scroll-margin-top: 90px;
+}
+
+.sumit-media-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+  gap: clamp(22px, 4vw, 54px);
+}
+
+.sumit-media h2 {
+  margin: 0 0 14px;
+  color: inherit;
+  font-family: 'Space Grotesk', var(--font-family);
+  font-size: clamp(1.45rem, 3vw, 2.4rem);
+  letter-spacing: -.045em;
+}
+
+.sumit-video video {
+  display: block;
+  width: min(100%, 380px);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 10px;
+  background: #17130e;
+  object-fit: cover;
+}
+
+.sumit-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.sumit-photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  background: #e9decf;
+}
+
+@media (max-width: 768px) {
+  .sumit-poster {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    min-height: calc(100svh - 56px - env(safe-area-inset-top) - var(--mobile-nav-height, 57px));
+  }
+
+  .sumit-poster-copy { gap: 12px; padding: 18px 16px; }
+  .sumit-poster-title { margin-bottom: 6px; }
+  .sumit-poster-name { font-size: clamp(2.1rem, 9.5vw, 4.5rem); line-height: .95; }
+  .sumit-poster-name span { display: inline; }
+  .sumit-poster-photos { min-height: 260px; }
+  .sumit-poster-main { object-position: 50% 35%; }
+  .sumit-poster-inset { width: clamp(72px, 21%, 130px); bottom: 15px; right: auto; left: 16px; }
+  .sumit-media-layout { grid-template-columns: minmax(0, 1fr); }
+  .sumit-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

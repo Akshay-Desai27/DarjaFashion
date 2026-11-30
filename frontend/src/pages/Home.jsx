@@ -34,7 +34,7 @@ export default function Home() {
   const { products, celebrityPhotos: celebrities } = useCatalog();
   const featuredCelebrities = featuredPortraits.filter(photo => celebrities.some(entry => entry.number === photo.number));
   const featuredProducts = bestSellersFirst(products.filter(product =>
-    product.badge === 'best-seller' || [1037, 1039, 1, 2].includes(product.id)));
+    product.badge === 'best-seller' || [1037, 1039, 1, 2].includes(product.id))).slice(0, 8);
   const newProducts = products.filter(product => (typeof product.id === 'string' || product.badge === 'new') && getProductBadges(product).includes('new')).slice(0, 4);
   const availablePicks = everydayTees.flatMap(pick => {
     const product = products.find(item => item.id === pick.id);

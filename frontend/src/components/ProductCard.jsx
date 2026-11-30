@@ -13,7 +13,7 @@ const ProductCard = ({ product }) => {
     <div className="product-card">
       <Link to={`/product/${product.id}`} className="product-card-link">
         <div className="product-image">
-          <img src={product.image} alt={product.name} loading="lazy" />
+          <img src={product.thumbnail ?? product.image} alt={product.name} loading="lazy" decoding="async" />
           <div className="product-badges">
             {getProductBadges(product).map(badge => <span key={badge} className={'badge-tag badge-' + badge}>
               {productBadgeLabels[badge]}
